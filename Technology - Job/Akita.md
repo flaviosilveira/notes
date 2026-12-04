@@ -44,4 +44,4 @@
 
 - /proc Process - Contém pastas nomeadas com os PIDs de coisas q estão rodando
 
-- 
+- Mesmo se com muito esforço (mais quinhentos “ifs” diferentes) conseguisse chegar em 95%, ainda assim não é suficiente. Chegar em 80% é fácil. os últimos 20% custam exponencialmente mais, e o último 1% pode ser impossível em muitos casos. É assim que as coisas funcionam. Todo mundo pára nos 80%.
